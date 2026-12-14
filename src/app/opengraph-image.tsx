@@ -45,7 +45,7 @@ export default async function Image() {
           <div style={{ display: "flex", flexDirection: "column" }}>
             {logo ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={logo} alt="" width={181} height={36} style={{ width: 181, height: 36 }} />
+              <img src={logo} alt="" width={213} height={36} style={{ width: 213, height: 36 }} />
             ) : (
               <div style={{ fontSize: 34, ...bold(1, NAVY) }}>verisoul</div>
             )}
