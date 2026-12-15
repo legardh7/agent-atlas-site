@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     description: fitDescription(`${n} ${plural(t.key)} Verisoul can identify. ${t.meaning}. Each page explains how the agent is detected.`),
     alternates: { canonical: abs(`/type/${t.slug}`) },
+    openGraph: { type: "website", siteName: SITE.name, url: abs(`/type/${t.slug}`), title: `${plural(t.key)} | ${SITE.name}`, description: fitDescription(`${n} ${plural(t.key)} Verisoul can identify. ${t.meaning}. Each page explains how the agent is detected.`), images: [{ url: abs("/opengraph-image"), width: 1200, height: 630, alt: "Verisoul Agent Atlas: every AI agent, crawler and automation tool Verisoul can identify, and how we know" }] },
   };
 }
 

@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   title: { absolute: "Agent Atlas: every AI agent and bot Verisoul identifies" },
   description: `A directory of ${TOTAL_AGENTS} AI agents, AI crawlers, assistants and headless browsers, with exactly how Verisoul detects each one, plus ${GUIDES.length} detection guides.`,
   alternates: { canonical: abs("/") },
+  openGraph: { type: "website", siteName: SITE.name, url: abs("/"), title: "Verisoul Agent Atlas", description: SITE.description },
 };
 
 export default function Home() {
