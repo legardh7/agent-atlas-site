@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     description: fitDescription(`${n} ${plural(t.key)} Verisoul can identify. ${t.meaning}. Each page explains how the agent is detected.`),
     alternates: { canonical: abs(`/type/${t.slug}`) },
+    openGraph: { type: "website", siteName: SITE.name, url: abs(`/type/${t.slug}`), title: `${plural(t.key)} | ${SITE.name}`, description: fitDescription(`${n} ${plural(t.key)} Verisoul can identify. ${t.meaning}. Each page explains how the agent is detected.`) },
   };
 }
 
