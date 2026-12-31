@@ -1,15 +1,5 @@
-/* Youth Medium, licensed for www.verisoul.ai and served from the Verisoul Webflow site's font library
-   (not committed here: the licence covers embedding on our domain, not redistributing the file) */
-@font-face {
-  font-family: "Youth";
-  src: url("https://cdn.prod.website-files.com/6627605478f226ce86d5c27f/fonts/6ae7ac0bb3d4b53d7696c31f-Youth-Medium.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
 /* Verisoul Agent Atlas: theme tokens and shared pieces.
-   Brand: Youth for headings, Geist for text, one blue accent (#2160fd), navy text (#0f1e3d), panel (#f3f8ff). */
+   Brand: Urbanist for headings, Geist for text, one blue accent (#2160fd), navy text (#0f1e3d), panel (#f3f8ff). */
 
 :root {
   --bg: #ffffff;
@@ -37,7 +27,7 @@
   --logo-filter: none;
   --shadow-pop: 0 12px 32px rgba(15, 30, 61, 0.12), 0 2px 6px rgba(15, 30, 61, 0.06);
   --font-sans: var(--font-geist-sans), "Geist", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Youth", var(--font-geist-sans), "Geist", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-urbanist), "Urbanist", var(--font-geist-sans), "Geist", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: var(--font-geist-mono), "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --container: 1280px;
   --gutter: 32px;
@@ -369,13 +359,13 @@ p {
 .meter.growing.big span:nth-child(3) { height: 13px; }
 .meter.growing.big span:nth-child(4) { height: 17px; }
 
-/* ---------- Type: Youth for headings, Geist for everything else ---------- */
+/* ---------- Type: Urbanist for headings, Geist for everything else ---------- */
 h1,
 h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  /* Youth comes in one weight (Medium); don't let the browser fake bold */
+  /* Urbanist is pinned to one weight (650, see src/fonts/urbanist.ts); don't let the browser fake bold */
   font-synthesis: none;
 }
 
